@@ -28,13 +28,18 @@
 <input type="hidden" name="_next" value="https://leemosel.com/thanks.html">
 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <label>Your name<input type="text" name="name" required autocomplete="name"></label>
-<label>School email<input type="email" name="email" required autocomplete="email" pattern="[A-Za-z0-9._%+\-]+@(?!(gmail|yahoo|hotmail|outlook|icloud|aol|proton|live|msn|comcast)\.)([A-Za-z0-9\-]+\.)*(edu|org|gov|k12\.[A-Za-z]{2}\.us)" title="Please use your school email address (for example ending in .edu, .org, .gov or .k12.xx.us)."></label>
+<label>School email<input type="email" name="email" required autocomplete="email" pattern="[A-Za-z0-9._%+\-]+@([A-Za-z0-9\-]+\.)+(edu|org|gov|com|us)" title="Please use your school or work email address (ending in .edu, .org, .gov, .com or .us)."></label>
 <label>School name and town<input type="text" name="school" required></label>
 <label>Grade(s) you teach <span class="opt">(optional)</span><input type="text" name="grades"></label>
 <label class="check"><input type="checkbox" name="consent" value="yes" required> I am a teacher or school librarian, and I agree that Lee Mosel may occasionally email me about the books.</label>
+<div class="robot"><label class="rbox"><input type="checkbox" id="human" required><span class="tick"></span><span>I am not a robot</span></label><span class="rlogo">Spam check</span></div>
 <button class="btn solid" type="submit">Get the guide</button>
 <p class="small">Your details are used only to send occasional news about the books. They are never shared or sold. To be removed, write to books at leemosel dot com. You must be 18 or older to request the guide.</p>
 </form>
+<script>
+(function(){var t0=Date.now(),f=document.querySelector('.tform');
+f.addEventListener('submit',function(e){if(Date.now()-t0<3000||f.querySelector('[name=_honey]').value){e.preventDefault();alert('Please take a moment to fill in the form.');}});})();
+</script>
 </main>
 <footer><span>© 2026 Lee Mosel. All rights reserved.</span><span>The Long Way Home · Home, Book One</span></footer>
 </div>
