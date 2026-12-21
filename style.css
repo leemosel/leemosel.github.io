@@ -67,3 +67,5 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font:500 12px Inter,
 .rbox input:focus-visible+.tick{outline:2px solid var(--gold);outline-offset:2px}
 .rlogo{font:600 10px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8a98ad}
 .tform label.rbox{flex-direction:row;align-items:center;font:500 15px Inter,sans-serif;letter-spacing:0;color:var(--ink)}
+.ferr{text-indent:0!important;margin:16px 0 0;padding:12px 14px;border:1px solid #c0634f;border-radius:3px;background:rgba(192,99,79,.15);color:#f3d1c8;font:500 14px/1.5 Inter,sans-serif}
+.cf-turnstile{min-height:65px}

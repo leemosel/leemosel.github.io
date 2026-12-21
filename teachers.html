@@ -12,6 +12,7 @@
 <meta property="og:url" content="https://leemosel.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -21,21 +22,23 @@
 <p class="num">For teachers and school librarians</p>
 <h1>Free Teacher's Guide</h1>
 <p class="first">The guide for <em>The Long Way Home</em> has chapter-by-chapter discussion questions, background on the real history in the book, classroom activities and vocabulary lists. It is free for classroom and library use.</p>
-<p>Enter your school email address and the download link appears on the next page.</p>
-<form class="tform" action="https://formsubmit.co/books@leemosel.com" method="POST">
-<input type="hidden" name="_subject" value="Teacher's guide request">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://leemosel.com/thanks.html">
+<p>Enter your school email address. The download link appears on the next page, and we also email it to you.</p>
+<p id="formerr" class="ferr" hidden></p>
+<form class="tform" action="https://weathered-meadow-3967.books-127.workers.dev/" method="POST">
 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <label>Your name<input type="text" name="name" required autocomplete="name"></label>
 <label>School email<input type="email" name="email" required autocomplete="email" pattern="[A-Za-z0-9._%+\-]+@([A-Za-z0-9\-]+\.)+(edu|org|gov|com|us)" title="Please use your school or work email address (ending in .edu, .org, .gov, .com or .us)."></label>
 <label>School name and town<input type="text" name="school" required></label>
 <label>Grade(s) you teach <span class="opt">(optional)</span><input type="text" name="grades"></label>
 <label class="check"><input type="checkbox" name="consent" value="yes" required> I am a teacher or school librarian, and I agree that Lee Mosel may occasionally email me about the books.</label>
-<div class="robot"><label class="rbox"><input type="checkbox" id="human" required><span class="tick"></span><span>I am not a robot</span></label><span class="rlogo">Spam check</span></div>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAG7Huwm1TCFOU77z" data-theme="dark"></div>
 <button class="btn solid" type="submit">Get the guide</button>
 <p class="small">Your details are used only to send occasional news about the books. They are never shared or sold. To be removed, write to books at leemosel dot com. You must be 18 or older to request the guide.</p>
 </form>
+<script>
+(function(){var m={email:"Please use your school or work email address.",robot:"The robot check didn't go through. Please tick it again and resend.",missing:"Please fill in all required fields and tick the box.",send:"Sorry, the email could not be sent just now. Please try again in a few minutes.",origin:"Please use the form on leemosel.com.",form:"Something went wrong. Please try again."};
+var c=new URLSearchParams(location.search).get("error");if(c){var p=document.getElementById("formerr");p.textContent=m[c]||m.form;p.hidden=false;}})();
+</script>
 <script>
 (function(){var t0=Date.now(),f=document.querySelector('.tform');
 f.addEventListener('submit',function(e){if(Date.now()-t0<3000||f.querySelector('[name=_honey]').value){e.preventDefault();alert('Please take a moment to fill in the form.');}});})();
