@@ -48,3 +48,13 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font:500 12px Inter,
  header.top{flex-direction:column;gap:12px}
  nav a{margin:0 9px;white-space:nowrap;font-size:12px}
 }
+.tform{margin:28px 0 0;display:flex;flex-direction:column;gap:16px}
+.tform label{display:flex;flex-direction:column;gap:6px;font:500 13px Inter,sans-serif;letter-spacing:.06em;color:var(--muted)}
+.tform input[type=text],.tform input[type=email]{font:18px Crimson,Georgia,serif;padding:10px 12px;border:1px solid var(--line);border-radius:3px;background:rgba(10,18,29,.6);color:var(--ink)}
+.tform input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.tform label.check{flex-direction:row;align-items:flex-start;gap:10px;font:17px/1.4 Crimson,Georgia,serif;letter-spacing:0;color:var(--ink)}
+.tform label.check input{margin-top:5px}
+.tform .opt{color:#8a98ad}
+.tform button{align-self:flex-start;cursor:pointer}
+.small{font:500 12px/1.5 Inter,sans-serif;color:#8a98ad;text-indent:0!important}
+@media (max-width:760px){nav a{margin:0 6px}}
