@@ -72,3 +72,6 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font:500 12px Inter,
 
 footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 footer a:hover{color:var(--ink,#1c2533)}
+
+.trailer{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#0a111c}
+.note{font:13px Inter,sans-serif;color:#8a98ad;margin:10px 0 0}
